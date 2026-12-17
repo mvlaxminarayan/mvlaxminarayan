@@ -1,7 +1,7 @@
 # Hi, I'm Laxmi Narayana 👋
 
 **Data Engineer | AI / ML | Data Quality & Test Automation**
-📍 Hillsboro, OR · Open to remote roles across the US
+📍 Manchester, CT · Open to remote roles across the US
 
 I have 17+ years in software quality and data engineering, and I now spend much of my time building AI-powered applications and machine-learning models. I care about pipelines and models that are tested, observable, and reliable in production.
 
